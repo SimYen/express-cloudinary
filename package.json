@@ -17,7 +17,7 @@
   },
   "homepage": "https://github.com/bhague1281/express-cloudinary#readme",
   "dependencies": {
-    "ejs": "^2.4.1",
+    "ejs": "^6.0.1",
     "express": "^4.13.4",
     "express-ejs-layouts": "^2.0.0"
   }
